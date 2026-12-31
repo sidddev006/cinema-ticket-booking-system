@@ -1,3 +1,6 @@
+package com.sidddev.cinema;
+import com.sidddev.cinema.SeatType;
+
 public class Seat {
     private final String seatNumber;
     private final SeatType seatType;

@@ -1,3 +1,5 @@
+package com.sidddev.cinema;
+
 import java.util.Arrays;
 
 public class Booking {

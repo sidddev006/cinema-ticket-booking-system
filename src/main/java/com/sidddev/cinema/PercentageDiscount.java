@@ -1,3 +1,4 @@
+package com.sidddev.cinema;
 public class PercentageDiscount implements Discount{
     private final double discountPercentage;
     PercentageDiscount(double percentage){

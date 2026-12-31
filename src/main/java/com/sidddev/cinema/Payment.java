@@ -1,3 +1,5 @@
+package com.sidddev.cinema;
+
 public class Payment {
     private final int paymentId;
     private final Booking booking;

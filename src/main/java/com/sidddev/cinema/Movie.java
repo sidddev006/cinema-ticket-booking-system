@@ -1,3 +1,4 @@
+package com.sidddev.cinema;
 public class Movie {
     private final int movieId;
     private final String title;
