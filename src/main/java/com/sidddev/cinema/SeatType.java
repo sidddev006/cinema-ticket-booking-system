@@ -1,3 +1,5 @@
+package com.sidddev.cinema;
+
 public enum SeatType {
     REGULAR(150),
     PREMIUM(250),

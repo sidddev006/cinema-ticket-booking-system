@@ -1,3 +1,4 @@
+package com.sidddev.cinema;
 import java.util.Scanner;
 
 public class Main {

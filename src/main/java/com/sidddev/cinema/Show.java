@@ -1,3 +1,4 @@
+package com.sidddev.cinema;
 import java.util.Arrays;
 public class Show {
     private final int showId;

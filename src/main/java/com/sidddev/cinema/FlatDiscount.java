@@ -1,3 +1,4 @@
+package com.sidddev.cinema;
 public class FlatDiscount implements Discount{
     private final double flatAmount;
     FlatDiscount(double flatAmount){

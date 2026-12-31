@@ -1,3 +1,4 @@
+package com.sidddev.cinema;
 import java.util.Arrays;
 public class Cinema {
     private final String name;
